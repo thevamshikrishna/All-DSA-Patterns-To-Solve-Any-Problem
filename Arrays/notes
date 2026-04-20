@@ -1,0 +1,305 @@
+[Arrays]
+
+
+Two Pointers
+
+
+Scenario: Look for problems where you need to iterate through the array with two pointers,
+typically starting from different ends or positions within the array.
+- Consider tasks that involve comparing or manipulating elements from two different parts of the array simultaneously.
+
+
+Clue: Look for problem descriptions mentioning a sorted array or the need to compare elements from both ends of the array.
+
+
+
+Sorting
+
+Scenario: Consider problems where arranging elements in a specific order can simplify searching, counting, or comparing elements efficiently. - Look for tasks where sorting elements according to certain criteria can lead to a solution or optimize subsequent operations.
+Clue: Look for problems mentioning that the array needs to be sorted first or hints that sorting might facilitate the solution process.
+
+
+Merge Intervals
+
+Scenario: Identify problems involving intervals or ranges of values, such as time intervals, scheduling, or overlapping events. - Look for tasks where you need to combine or compare intervals, merge overlapping intervals, or find intersections between them.
+Clue: Look for problems where the input involves intervals represented as pairs of start and end points, and the task revolves around combining or manipulating these intervals.
+
+
+Sliding Window
+
+Scenario: Identify problems involving contiguous subarrays or substrings where you need to maintain a window of elements and slide it across the array. - Look for tasks where you need to track a subset of elements within the array that satisfies specific conditions.
+Clue: Look for problems involving contiguous subarrays, hints that a "window" needs to slide through the array, or mention of properties like "maximum sum" or "minimum length."
+
+Prefix Sums
+
+Scenario: Consider problems where you need to compute cumulative sums or averages of elements in subarrays or answer queries about subarray sums efficiently. - Look for tasks where precomputing sums or other aggregate values can help reduce the time complexity of operations involving subarrays.
+Clue: Look for problems mentioning subarray sums, cumulative sums, or range sums, and hints that precomputing sums might optimize the solution.
+
+
+
+[ Binary Search ]
+
+Basic Binary Search
+
+Scenario: Involves searching for a target element in a sorted array by repeatedly dividing the search interval in half.
+Clue: Look for scenarios where the array is sorted, and you need to find a specific element efficiently.
+
+
+Range Search
+
+Scenario: Involves searching for the maximum or minimum value that satisfies a specific condition within a given range.
+Clue: Look for scenarios where you need to optimize a value within a given range, such as maximizing or minimizing a certain condition.
+
+
+Allocation Problems
+
+Scenario: Involves dividing resources or items among multiple entities while optimizing a certain criterion.
+Clue: Look for scenarios where resources need to be distributed among entities with certain constraints, and the goal is to optimize a certain criterion, such as minimizing the maximum or maximizing the minimum.
+
+Counting Occurences
+
+Scenario: Involves counting the number of occurrences of a specific value or satisfying a certain condition.
+Clue: Look for scenarios where you need to count occurrences or determine the frequency of certain elements/values in a sorted array or range.
+
+
+Bitonic Array Search
+
+Scenario: Involves searching for an element in a bitonic array, which first increases and then decreases (or vice versa).
+Clue: Look for scenarios where the array exhibits a bitonic behavior, and you need to find an element within it efficiently.
+
+
+
+[ Strings ]
+
+Two Pointers
+
+Scenario: Utilize two pointers when the problem involves searching for pairs or triplets of characters within a string that satisfy specific conditions, particularly in sorted strings or when the order matters.
+Clue: Look for problem descriptions mentioning the need to compare characters from both ends of the string or to traverse the string simultaneously with two pointers. Phrases like "pair of characters," "triplet of characters," or "sorted string" indicate the potential application of two pointers.
+
+
+Hashmaps
+
+Scenario: Employ hashmaps when the problem involves frequency counting, grouping characters based on some property, or checking for the existence of certain characters in the string. Hashmaps offer efficient storage and retrieval of characters by keys.
+Clue: Phrases like "count," "frequency," "group," or "exist" suggest the potential use of hashmaps in the problem. Problems requiring counting occurrences, grouping similar characters, or checking for the presence of specific characters often indicate the application of hashmaps.
+
+
+Sliding Window
+
+Scenario: Apply sliding window technique when you need to find a contiguous substring within the string with specific properties (e.g., maximum sum, minimum size, longest length) and you can adjust the window size dynamically as you traverse the string.
+Clue: Problems involving contiguous substrings often hint at the use of sliding window technique. Look for phrases like "substring," "contiguous characters," "sliding window," or hints that a window needs to slide through the string.
+
+String Manipulation
+
+Scenario: Utilize string manipulation techniques when tasked with operations such as reversing, splitting, joining, or converting strings into different formats. These techniques are useful for parsing input, formatting output, or transforming strings according to specific rules.
+Clue: Problem descriptions mentioning operations like "manipulate," "convert," "parse," or specific string operations (e.g., reversing, splitting) indicate the need for string manipulation techniques.
+
+
+Regular Expressions
+
+Scenario: Apply regular expressions when the problem involves pattern matching or string validation based on specific rules, especially complex patterns or constraints. Regular expressions provide a powerful way to search, validate, and manipulate text efficiently.
+Clue: Look for phrases like "pattern," "validation," "matching," or specific patterns (e.g., email addresses, phone numbers) in problem descriptions. Problems requiring validation of input strings against specific patterns or constraints often suggest the application of regular expressions.
+
+
+
+[ Recursion ]
+
+Basic Recursive Functions
+
+Scenario: Implement basic recursive functions that solve a problem by dividing it into smaller instances of the same problem until a base case is reached.
+Clue: Problems where the solution can be naturally expressed in terms of smaller instances of the same problem, such as factorial calculation, Fibonacci sequence generation, or exponentiation.
+
+Divide & Conquer
+
+Scenario: Break down a problem into smaller subproblems of the same type, solve each subproblem recursively, and combine their solutions to solve the original problem.
+Clue: Tasks where the solution to a larger problem can be obtained by recursively combining solutions to smaller instances of the same problem, such as binary search or finding maximum or minimum elements in an array.
+
+Backtracking
+
+Scenario: Explore all potential solutions to a problem by trying out different choices and backtracking when a dead-end is reached, undoing choices and trying alternative paths.
+Clue: Problems where you need to find all permutations, combinations, or subsets of elements while satisfying specific constraints.
+
+Recursive Search
+
+Scenario: Search for a target element or solution recursively by exploring different branches of a search space until the target is found or the search space is exhausted.
+Clue: Problems involving searching for specific elements or solutions in a structured or unstructured search space. Tasks requiring finding paths in mazes, solving Sudoku puzzles, or searching for elements in a tree or graph.
+
+
+[ Linked List ]
+
+Fast and Slow Pointers
+
+Scenario: You have a problem where you need to find pairs of elements that meet certain conditions, such as the midpoint of the linked list, detecting cycles, or removing specific elements.
+Clue: Look for problems that involve traversing the linked list efficiently using two pointers simultaneously, often requiring pointer manipulation or comparison.
+
+Dummy Node Technique
+
+Scenario: You need to simplify edge cases, such as handling an empty list or adding/removing elements at the beginning.
+Clue: Problems often involve scenarios where dealing with the head of the linked list is cumbersome or requires special treatment.
+
+Recursion Technique
+
+Scenario: Solving problems that require traversal or manipulation of the linked list structure in a recursive manner.
+Clue: Look for problems where a recursive approach provides an elegant solution, such as dividing it into subproblems.
+
+In-Place Reversal Technique
+
+Scenario: You need to reverse the linked list in-place without using extra space, typically by modifying the pointers iteratively.
+Clue: Problems where you're asked to reverse the linked list or perform operations on segments without using additional data structures.
+
+
+[ Stack & Queues ]
+
+Design Problems
+
+Scenario: When you need to design and implement a custom data structure based on stacks.
+Clue: Look for problems that require you to design a stack-based system or implement specific functionalities.
+
+Monotonic Stack
+
+Scenario: You encounter a problem where you need to find the nearest smaller or greater element to the left or right in an array. For example, finding the nearest greater element on the right in an array.
+Clue: Look for problems where you need to maintain a monotonic increasing or decreasing stack to efficiently track elements' positions or values.
+
+Expression Evaluation
+
+Scenario: You encounter problems involving arithmetic or logical expression evaluation, where you need to parse and compute expressions.
+Clue: Look for problems that involve evaluating arithmetic expressions or postfix notation
+
+Two Stacks
+
+Scenario: You need to maintain a specific order or perform operations efficiently by utilizing two stacks, such as simulating a queue using two stacks.
+Clue: Look for problems where you can simulate a specific behavior or implement operations efficiently by employing two stacks.
+
+Sliding Window & Monotonic Queue
+
+Scenario: You need to maintain a sliding window or find the maximum/minimum element in a window efficiently, often used in problems involving data stream processing or window-based statistics.
+Clue: Look for problems where you need to process elements in a sliding window or maintain monotonicity in a queue, especially in array-related or streaming problems.
+
+[ Binary Trees & BST ]
+
+Traversal
+
+Scenario: You need to visit each node in the tree exactly once, exploring all nodes in a specific order (e.g., inorder, preorder, postorder).
+Clue: Look for problems where you must visit each node systematically without missing any, often requiring recursion or iteration.
+
+Mirror & Symmetry
+
+Scenario: You are tasked with determining whether a binary tree is symmetric or transforming it into its mirror image.
+Clue: Look for problems where you compare the left and right subtrees recursively or swap the left and right children to achieve symmetry.
+
+Traversal & Search
+
+Scenario: You need to search for a specific value or perform other queries on a binary tree, such as finding the lowest common ancestor or the kth smallest/largest element.
+Clue: Look for problems where you apply different traversal techniques or search algorithms specific to binary trees, such as inorder traversal or binary search.
+
+Validation & Properties
+
+Scenario: You need to validate properties of a binary tree, such as whether it's a binary search tree or a balanced tree.
+Clue: Explore problems where you verify specific conditions or properties of binary trees, such as BST validation, balancedness checks, or identifying the diameter of the tree.
+
+Path Sum & Root to Leaf
+
+Scenario: You need to find paths in a binary tree that sum up to a target value or enumerate all root-to-leaf paths.
+Clue: Explore problems where you traverse the tree while keeping track of the path and its sum, recursively exploring all possible paths.
+
+Construction
+
+Scenario: You need to create a binary tree from given input data, such as an array, inorder and preorder/postorder traversal sequences, or level order traversal.
+Clue: Explore problems where you must build a binary tree based on provided specifications, reconstructing the tree from its serialized form or given traversal sequences.
+
+[ Priority Queues ]
+
+Finding Kth Largest/Smallest
+
+Scenario: You have a large dataset, and you need to efficiently find the Kth largest or smallest element.
+Clue: Look for problems where you need to track the K largest or smallest elements while processing the dataset.
+
+Top K Frequent Elements
+
+Scenario: You're analyzing data and need to identify the most frequently occurring elements.
+Clue: Look for problems where you need to track element frequencies and select the top K elements based on occurrence count.
+
+Merge K Lists
+
+Scenario: You have K sorted lists and need to merge them into a single sorted list.
+Clue: Look for problems where you're required to merge multiple sorted sequences while maintaining order.
+
+Design Problems
+
+Scenario: You're tasked with designing a custom data structure using priority queues to solve specific problems efficiently.
+Clue: Look for problems where you need to design a data structure using priority queues for various functionalities.
+
+[ Dynamic Programming ]
+
+Basic Dynamic Programming
+
+Scenario: You encounter a problem where recursive calls result in redundant computations, leading to inefficiency. The problem can be optimized by storing the results of previous computations in a data structure.
+Clue: Look for recursive problems where subproblems are overlapping or repetitive.
+
+Optimal Substructure
+
+Scenario: You encounter a problem where an optimal solution can be constructed from optimal solutions of its subproblems.
+Clue: Look for problems where the optimal solution to the problem can be formed by combining optimal solutions of its subproblems.
+
+Knapsack Problems
+
+Scenario: You encounter a problem where you need to optimize the allocation of resources to maximize or minimize a value, subject to capacity constraints.
+Clue: Look for problems where you need to select items from a set to maximize or minimize a value without exceeding capacity constraints.
+
+Counting Problems
+
+Scenario: You encounter a problem where you need to count the number of ways to achieve a certain outcome, subject to certain constraints.
+Clue: Look for problems where you can define states representing counts, and transitions between states correspond to valid outcomes.
+
+Interval/Range DP
+
+Scenario: You encounter a problem where you need to find optimal solutions for subintervals within a larger interval.
+Clue: Look for problems where the optimal solution for a given interval can be derived from optimal solutions of its subintervals.
+
+Probability & Expectations
+
+Scenario: You encounter a problem where you need to compute the probability of certain events or the expected value of a random variable.
+Clue: Look for problems where you can model the problem using probability distributions or expected values and use dynamic programming to compute them efficiently.
+
+
+[ Graphs ]
+
+Finding Connected Components
+
+Scenario: You're given a graph, and you need to identify distinct subgraphs where all vertices are connected to each other by paths.
+Clue: Look for problems where you need to group nodes based on their connectivity, often involving DFS or BFS traversal.
+
+Shortest Path Finding
+
+Scenario: Given a graph with weighted edges, you're tasked with finding the shortest path between two nodes.
+Clue: Look for problems where you need to optimize distance or traversal time between two points, typically using Dijkstra's or BFS algorithms.
+
+Cycle Detection
+
+Scenario: You're required to detect whether a graph contains cycles or not.
+Clue: Look for problems where you need to ensure that no node is visited more than once during traversal, employing DFS or BFS to detect back edges.
+
+Minimum Spanning Tree
+
+Scenario: You're tasked with finding the minimum weight connected subtree that connects all vertices in a graph.
+Clue: Look for problems involving weighted edges and the need to minimize the total weight to connect all nodes.
+
+Directed Acyclic Graph (DAG) Traversal
+
+Scenario: You're given a directed graph without cycles, and you need to traverse it efficiently.
+Clue: Look for problems where you need to perform a topological sort or find the longest path without revisiting nodes.
+
+Graph Coloring
+
+Scenario: You need to determine if a given undirected graph is bipartite, i.e., it's possible to split the vertices into two independent sets such that no edge connects vertices of the same set. You need to assign colors to the vertices of a graph such that no two adjacent vertices have the same color.
+Clue: Look for problems where you need to color nodes alternatively while traversing the graph to detect any conflicts. Look for problems where you need to color the graph with a minimum number of colors without violating the coloring rule.
+
+
+
+
+
+
+
+
+
+
+
